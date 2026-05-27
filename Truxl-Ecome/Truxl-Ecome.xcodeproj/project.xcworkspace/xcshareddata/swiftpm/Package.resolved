@@ -1,0 +1,15 @@
+{
+  "originHash" : "f8bbf6a7a0d5ac3cbf1d0e1742ae690699a6df652c003e1c8fdfc425ea7776cf",
+  "pins" : [
+    {
+      "identity" : "truxl-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/truxl/truxl-ios-sdk",
+      "state" : {
+        "revision" : "8ae5af87f929848eff19b4b09d3a1876f21a0753",
+        "version" : "0.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
